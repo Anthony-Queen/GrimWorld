@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxqnkh0kl1yh4"
-path="res://.godot/imported/insanity_bar.png-81b49935eaad62db86229eb988523240.ctex"
+path="res://.godot/imported/insanity_bar.png-9fc137d6bf8f978295afd11192d9d3fa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Bars/insanity_bar.png"
-dest_files=["res://.godot/imported/insanity_bar.png-81b49935eaad62db86229eb988523240.ctex"]
+source_file="res://assets/Bars/insanity_bar.png"
+dest_files=["res://.godot/imported/insanity_bar.png-9fc137d6bf8f978295afd11192d9d3fa.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cijvxv7b5aagb"
-path.s3tc="res://.godot/imported/MaleOrkind.png-c27106a39436914a5a79f7bb5f22b5c2.s3tc.ctex"
+path.s3tc="res://.godot/imported/MaleOrkind.png-3f2222b87a83fd49f68a6c40f5d8fbbf.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Original/Enemies & NPCs/MaleOrkind.png"
-dest_files=["res://.godot/imported/MaleOrkind.png-c27106a39436914a5a79f7bb5f22b5c2.s3tc.ctex"]
+source_file="res://assets/Original/Enemies & NPCs/MaleOrkind.png"
+dest_files=["res://.godot/imported/MaleOrkind.png-3f2222b87a83fd49f68a6c40f5d8fbbf.s3tc.ctex"]
 
 [params]
 
