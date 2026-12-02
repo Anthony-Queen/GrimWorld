@@ -1,0 +1,5 @@
+res://Scenes/main_scene.tscn
+res://Scripts/main_scene.gd
+res://Scripts/UI/main_menu.gd
+res://Scripts/World/world.gd
+res://Scenes/World/world.tscn

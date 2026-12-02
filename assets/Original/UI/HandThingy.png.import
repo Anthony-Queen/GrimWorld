@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lrydoqqysqfg"
-path.s3tc="res://.godot/imported/HandThingy.png-49f0bd10e1c6f22e6ee789cba7e84320.s3tc.ctex"
+path.s3tc="res://.godot/imported/HandThingy.png-3a8c919111c5a8f8db569928442ce7a6.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/Original/UI/HandThingy.png"
-dest_files=["res://.godot/imported/HandThingy.png-49f0bd10e1c6f22e6ee789cba7e84320.s3tc.ctex"]
+source_file="res://Assets/Original/UI/HandThingy.png"
+dest_files=["res://.godot/imported/HandThingy.png-3a8c919111c5a8f8db569928442ce7a6.s3tc.ctex"]
 
 [params]
 

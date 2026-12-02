@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c3rpqut2nedpx" path="res://Scenes/UI/stats.tscn" id="2_r3b37"]
 [ext_resource type="Script" uid="uid://c8xbs8g641lmq" path="res://Scripts/UI/skill_box.gd" id="3_jmvs4"]
 
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n4iv4"]
 bg_color = Color(0.39215687, 0.39215687, 0.39215687, 0.5882353)
 border_width_left = 4

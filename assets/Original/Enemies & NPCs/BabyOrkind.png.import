@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://py6kfmavn38"
-path.s3tc="res://.godot/imported/BabyOrkind.png-7be80552dd19393bfabbaac8540d0ba3.s3tc.ctex"
+path.s3tc="res://.godot/imported/BabyOrkind.png-36e95b37c957b716b253f52cda7993e4.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/Original/Enemies & NPCs/BabyOrkind.png"
-dest_files=["res://.godot/imported/BabyOrkind.png-7be80552dd19393bfabbaac8540d0ba3.s3tc.ctex"]
+source_file="res://Assets/Original/Enemies & NPCs/BabyOrkind.png"
+dest_files=["res://.godot/imported/BabyOrkind.png-36e95b37c957b716b253f52cda7993e4.s3tc.ctex"]
 
 [params]
 

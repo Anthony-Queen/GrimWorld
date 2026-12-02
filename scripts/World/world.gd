@@ -2,8 +2,8 @@ extends Node3D
 
 
 # Load exit and dialogue scenes
-var ChoiceScene : PackedScene = load("res://scenes/UI/Dialoguechoices.tscn")
-var ExitScene : PackedScene = load("res://scenes/UI/exit_menu.tscn")
+var ChoiceScene : PackedScene = load("res://Scenes/UI/Dialoguechoices.tscn")
+var ExitScene : PackedScene = load("res://Scenes/UI/exit_menu.tscn")
 
 # Keep track of instanced exit scene
 var exit_scene : bool = false

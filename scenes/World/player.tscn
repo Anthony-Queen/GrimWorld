@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ivdbvmft1vye" path="res://Scripts/World/player.gd" id="1_3vyb7"]
 [ext_resource type="Texture2D" uid="uid://qk62ygsjptjb" path="res://Assets/Original/Enemies & NPCs/Main_Carachter.png" id="2_cni87"]
 
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_g2els"]
 size = Vector3(0.58569336, 0.9370117, 0.1574707)
 

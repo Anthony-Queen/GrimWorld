@@ -18,7 +18,6 @@ background_mode = 2
 sky = SubResource("Sky_71j4m")
 ambient_light_source = 3
 reflected_light_source = 2
-ssr_enabled = true
 glow_enabled = true
 glow_strength = 2.0
 volumetric_fog_albedo = Color(0.659, 0.671, 0.698, 1)
