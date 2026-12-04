@@ -1,20 +1,7 @@
 res://Scenes/main_scene.tscn
-res://Scripts/UI/load_save.gd
-res://Scripts/Data/save_data.gd
-res://Scripts/Data/character_data.gd
-res://Scripts/World/player.gd
-res://Scripts/Battle/character.gd
-res://Scripts/Battle/battle.gd
-res://Scripts/UI/exit_menu.gd
-res://Scripts/World/NPC.gd
-res://Scripts/World/world.gd
-res://Scripts/World/RandEncounters.gd
-res://Scripts/UI/settings.gd
-res://Scenes/Battle/battle.tscn
-res://Scenes/UI/load_save.tscn
-res://Scenes/UI/settings.tscn
-res://Scenes/UI/exit_menu.tscn
-res://EnemyResources/enemy1.tres
-res://Scripts/UI/main_menu.gd
 res://Scripts/main_scene.gd
+res://Scripts/World/player.gd
+res://Scenes/World/player.tscn
+res://Scripts/World/RandEncounters.gd
+res://Scenes/World/world.tscn
 res://Assets/MeshLibrary & Resources/basic_library.meshlib

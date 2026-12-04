@@ -5,6 +5,7 @@ class_name Player
 
 @export var camera_3d : Camera3D
 @export var animation_player : AnimationPlayer
+@export var timer : Timer
 
 # State machine
 enum States {idle, walking}
@@ -14,9 +15,6 @@ var state : States = States.idle : set = set_state
 const speed : float = 3.25 # Movement speed
 
 var direction : Vector2
-
-var moving : bool = false # Check if moving, for random encounters
-
 
 # Set battle's character
 func _ready() -> void :
@@ -37,12 +35,10 @@ func _physics_process(_delta: float) -> void :
 	# Toggle between walking and running state
 	if velocity.x == 0 and velocity.z == 0 :
 		
-		moving = false
 		state = States.idle
 	
 	else :
 		
-		moving = true
 		state = States.walking
 	
 	move_and_slide()
@@ -57,5 +53,14 @@ func set_state(new_state : States) -> void :
 	
 	if state == States.idle :
 		
-		moving = false
 		animation_player.play("idle")
+		
+		if timer.paused == false :
+			timer.paused = true
+	
+	if state == States.walking :
+		
+		animation_player.play("walking")
+		
+		if timer.paused == true :
+			timer.paused = false

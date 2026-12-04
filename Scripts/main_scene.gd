@@ -50,7 +50,7 @@ func _on_battle_won() -> void :
 	
 	get_child(2).queue_free()
 	
-	add_child.call_deferred(World.instantiate())
+	add_child(World.instantiate())
 	
 	player.position = SaveData.player_data.position
 	

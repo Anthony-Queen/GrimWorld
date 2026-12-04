@@ -13,8 +13,7 @@ var old_pos : Vector3
 var randFloat : float
 
 
-# Called at the start, to start loop
-func _ready() -> void :
+func _on_timer_timeout() -> void :
 	
 	check_encounter()
 
@@ -22,12 +21,8 @@ func _ready() -> void :
 # Check for encounters
 func check_encounter() -> void :
 	
-	# Create scene timer
-	var timer : SceneTreeTimer = get_tree().create_timer(1.0)
-	await timer.timeout
-	
 	# check for movement
-	if self in playerCollision.get_overlapping_areas() and player.moving == true :
+	if self in playerCollision.get_overlapping_areas() :
 		
 		# Get random float
 		randFloat = randf()
@@ -47,9 +42,7 @@ func check_encounter() -> void :
 			
 			# Enter battle
 			Globals.emit_signal("entered_battle")
-	
-	# Start over 
-	check_encounter()
+
 
 # Calc enemies and their type
 func calc_enemies() -> void :
