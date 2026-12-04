@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://it4lgoxksppx"]
+
+[ext_resource type="Texture2D" uid="uid://cvdkwbqjhbbnk" path="res://Assets/MeshLibrary & Resources/floor_2.png" id="1_iafgv"]
+[ext_resource type="Texture2D" uid="uid://byiooiqd6mien" path="res://Assets/MeshLibrary & Resources/wall_mid.png" id="2_vdg1p"]
+[ext_resource type="ArrayMesh" uid="uid://bg48ro14r7fsl" path="res://Assets/Original/TileMap/ShmollGrass.obj" id="3_vdg1p"]
+[ext_resource type="ArrayMesh" uid="uid://dr7042v1us3na" path="res://Assets/Original/TileMap/BigTallGrass.obj" id="4_iggnb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l3io1"]
+diffuse_mode = 2
+albedo_texture = ExtResource("1_iafgv")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 0
+
+[sub_resource type="BoxMesh" id="BoxMesh_djix4"]
+material = SubResource("StandardMaterial3D_l3io1")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iafgv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vdg1p"]
+diffuse_mode = 2
+albedo_texture = ExtResource("2_vdg1p")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 0
+
+[sub_resource type="BoxMesh" id="BoxMesh_vdg1p"]
+material = SubResource("StandardMaterial3D_vdg1p")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vdg1p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iggnb"]
+size = Vector3(1, 0.05, 1)
+
+[node name="MeshLib" type="Node3D" unique_id=1897648186]
+
+[node name="floor" type="MeshInstance3D" parent="." unique_id=1544354900]
+visible = false
+mesh = SubResource("BoxMesh_djix4")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor" unique_id=1214590862]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor/StaticBody3D" unique_id=867066677]
+shape = SubResource("BoxShape3D_iafgv")
+
+[node name="wall" type="MeshInstance3D" parent="." unique_id=1321927884]
+visible = false
+mesh = SubResource("BoxMesh_vdg1p")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall" unique_id=1650202722]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall/StaticBody3D" unique_id=894249339]
+shape = SubResource("BoxShape3D_vdg1p")
+
+[node name="ShmollGrass" type="MeshInstance3D" parent="." unique_id=613575586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, -0.5, 0.5)
+visible = false
+mesh = ExtResource("3_vdg1p")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="ShmollGrass" unique_id=1604203142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -0.025, -0.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ShmollGrass/StaticBody3D" unique_id=1915761234]
+shape = SubResource("BoxShape3D_iggnb")
+
+[node name="BigTallGrass" type="MeshInstance3D" parent="." unique_id=307644305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+visible = false
+mesh = ExtResource("4_iggnb")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="BigTallGrass" unique_id=1527091255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.025, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BigTallGrass/StaticBody3D" unique_id=1312181512]
+shape = SubResource("BoxShape3D_iggnb")

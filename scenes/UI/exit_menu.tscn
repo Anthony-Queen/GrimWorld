@@ -6,7 +6,6 @@
 [ext_resource type="Texture2D" uid="uid://b07w8uvrhsrj" path="res://Assets/Bars/Bar 3 Blue0001.png" id="4_u6w4c"]
 [ext_resource type="Texture2D" uid="uid://0y1lqwla0evr" path="res://Assets/Bars/Bar 3 Purple0001.png" id="5_67fdm"]
 
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_clgl0"]
 draw_center = false
 border_width_left = 4

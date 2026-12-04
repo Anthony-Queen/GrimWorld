@@ -5,13 +5,13 @@ extends Control
 
 
 # Go back to main menu if "yes" is pressed
-func _on_button_button_up() -> void :
+func _on_yes_button_up() -> void :
 	
-	var main_menu : PackedScene = load("res://scenes/UI/main_menu.tscn")
+	var main_menu : PackedScene = load("res://Scenes/UI/main_menu.tscn")
 	
 	get_parent().get_parent().queue_free()
 	
-	get_parent().get_parent().get_parent().add_child(main_menu.instantiate())
+	get_parent().get_parent().get_parent().add_child.call_deferred(main_menu.instantiate())
 
 
 # Show exit prompt if "exit" is pressed
@@ -26,7 +26,7 @@ func _on_stats_button_up() -> void :
 	stats_menu.visible = not stats_menu.visible
 
 
-# Close menu if "closed" is pressed
+# Close menu if "close" is pressed
 func _on_close_button_up() -> void :
 	
 	stats_menu.visible = not stats_menu.visible

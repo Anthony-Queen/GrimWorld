@@ -2,6 +2,7 @@ extends Sprite3D
 
 class_name Character
 
+
 @export var battle: Node3D
 
 @export var stats : Stats # Export battle hud stats
@@ -15,7 +16,7 @@ var dead : bool = false
 var played : bool = false
 var choosing : bool = false
 var starting_position : Vector3
-var attacking_position : Vector3
+var attacking_position : Vector3 = Vector3(0, starting_position.y, 6)
 var your_turn : bool = false
 var speed : int
 
@@ -48,7 +49,7 @@ func _ready() -> void :
 	self.starting_position = position
 	self.attacking_position = Vector3(0, starting_position.y, 6)
 
-func _process(_delta: float) -> void :
+func _process(_delta : float) -> void :
 	
 	# Move character forward and make action panel visible
 	if your_turn and not dead :
@@ -62,6 +63,7 @@ func _process(_delta: float) -> void :
 	# Change turn if deaad
 	elif your_turn and dead :
 		
+		self.played = true
 		battle.emit_signal("turn_changed", self)
 	
 	# Move character backwards

@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://52hjvgobcyph" path="res://Scripts/UI/v_scroll_bar.gd" id="1_jc5qg"]
 [ext_resource type="Script" uid="uid://4sugubinqcr0" path="res://Scripts/UI/load_save.gd" id="1_t20jw"]
 
-
 [sub_resource type="LabelSettings" id="LabelSettings_8xwjm"]
 font_size = 120
 
@@ -177,7 +176,7 @@ offset_bottom = 23.0
 text = "save 9
 level :"
 
-[connection signal="button_up" from="Label/Button" to="." method="_on_button_button_up"]
+[connection signal="button_up" from="Label/Button" to="." method="_on_exit_button_up"]
 [connection signal="value_changed" from="VScrollBar" to="VScrollBar" method="_on_value_changed"]
 [connection signal="button_up" from="Node2D/VBoxContainer/load0" to="." method="_on_load_0_button_up"]
 [connection signal="button_up" from="Node2D/VBoxContainer/load1" to="." method="_on_load_1_button_up"]

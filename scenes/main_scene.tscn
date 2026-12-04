@@ -5,7 +5,6 @@
 [sub_resource type="Environment" id="Environment_w2twt"]
 background_mode = 3
 background_canvas_max_layer = -1
-glow_enabled = true
 glow_intensity = 0.25
 glow_strength = 2.0
 fog_enabled = true
@@ -27,10 +26,8 @@ tags = {
 loop = true
 loop_offset = 3.0
 
-[node name="MainScene" type="Node3D" unique_id=1438953692 node_paths=PackedStringArray("world_environment", "audio_player")]
+[node name="MainScene" type="Node3D" unique_id=1438953692]
 script = ExtResource("1_52fb6")
-world_environment = NodePath("CanvasEnvironment")
-audio_player = NodePath("AudioStreamPlayer")
 
 [node name="CanvasEnvironment" type="WorldEnvironment" parent="." unique_id=1477201799]
 environment = SubResource("Environment_w2twt")

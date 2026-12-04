@@ -1,9 +1,6 @@
 extends Node3D
 
 
-@export var world_environment : WorldEnvironment
-@export var audio_player : AudioStreamPlayer
-
 @export var battle: Node3D
 
 # Load scenes to instantiate
@@ -15,11 +12,12 @@ var World : PackedScene = load("res://Scenes/World/world.tscn")
 var player : Player
 
 
-func _ready() -> void:
+func _ready() -> void :
 	
 	Globals.audio_stream_player = $AudioStreamPlayer
+	Globals.world_environment = $CanvasEnvironment.get_environment()
 	
-	# Connect to battle signals
+	# Connect to battle signal
 	Globals.connect("entered_battle", _on_battle_entered)
 	
 	# Check for setting's files
@@ -27,12 +25,12 @@ func _ready() -> void:
 		
 		SaveData.settings = ResourceLoader.load("user://settings.tres")
 	
-	# set brightness and sound settings
-	world_environment.environment.adjustment_brightness = SaveData.settings.brightness
+	# Set brightness and sound settings
+	Globals.world_environment.adjustment_brightness = SaveData.settings.brightness
 	
-	audio_player.volume_linear = SaveData.settings.master_sound
+	Globals.audio_stream_player.volume_linear = SaveData.settings.master_sound
 	
-	add_child(MainMenu.instantiate())
+	add_child.call_deferred(MainMenu.instantiate())
 
 
 # Called when battle is entered, to instiantiate the battle scene and save the player's current position
@@ -52,7 +50,7 @@ func _on_battle_won() -> void :
 	
 	get_child(2).queue_free()
 	
-	add_child(World.instantiate())
+	add_child.call_deferred(World.instantiate())
 	
 	player.position = SaveData.player_data.position
 	

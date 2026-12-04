@@ -8,8 +8,6 @@ class_name NPC
 @onready var SmallDialogue : Sprite3D = $SmallDialogue
 @onready var player : Player = $"../Player"
 
-@export var npc_sprite : Sprite3D # Export sprite to add to battle
-
 @export var self_resource : Resource # Enemy resource, containing stats and sprites
 
 @export var max_health : int

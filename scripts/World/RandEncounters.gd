@@ -2,15 +2,15 @@ extends Area3D
 
 
 # Player and its area
-@onready var player :Player = $"../Player"
+@onready var player : Player = $"../Player"
 @onready var playerCollision : Area3D = $"../Player/PlayerArea"
 
 # variables to handle movement
-var current_pos: Vector3
-var old_pos: Vector3
+var current_pos : Vector3
+var old_pos : Vector3
 
 # varibles to handle encounter chance
-var randFloat: float
+var randFloat : float
 
 
 # Called at the start, to start loop

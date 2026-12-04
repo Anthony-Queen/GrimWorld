@@ -23,7 +23,7 @@ func calc_files() -> void :
 	
 	save_files = 0
 	
-	for i in 4 : 
+	for i in 9 : 
 		
 		if FileAccess.file_exists("user://save_data" + str(i) + ".tres") :
 			

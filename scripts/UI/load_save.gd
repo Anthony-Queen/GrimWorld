@@ -4,11 +4,11 @@ extends Control
 # Instantiate world scene and load save
 func change_scene_to_game(n_save : int) -> void : 
 	
-	var game : PackedScene = load("res://scenes/world.tscn")
+	var game : PackedScene = load("res://Scenes/world.tscn")
 	
 	self.queue_free()
 	
-	get_parent().add_child(game.instantiate())
+	get_parent().add_child.call_deferred(game.instantiate())
 	
 	SaveData.current_data = n_save
 	
@@ -16,13 +16,13 @@ func change_scene_to_game(n_save : int) -> void :
 
 
 # Go back to main menu
-func _on_button_button_up() -> void :
+func _on_exit_button_up() -> void :
 	
-	var main_menu : PackedScene = load("res://scenes/UI/main_menu.tscn")
+	var main_menu : PackedScene = load("res://Scenes/UI/main_menu.tscn")
 	
 	self.queue_free()
 	
-	get_parent().add_child(main_menu.instantiate())
+	get_parent().add_child.call_deferred(main_menu.instantiate())
 
 
 # Select save 1

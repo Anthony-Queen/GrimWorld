@@ -1,6 +1,7 @@
 extends Node
 
 
+var world_environment : Environment
 var audio_stream_player : AudioStreamPlayer
 
 @warning_ignore_start("unused_signal")

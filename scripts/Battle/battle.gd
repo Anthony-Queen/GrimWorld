@@ -42,7 +42,7 @@ func _on_turn_changed(cur_char : Sprite3D) -> void :
 		
 		await cur_char.battle_hud.get_child(1).fade_out_right_left()
 	
-	# if the current node is the last, turn is reset to 0
+	# If an enemy attacked, resets it
 	else :
 		
 		cur_char.attacked = false

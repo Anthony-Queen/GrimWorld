@@ -5,16 +5,13 @@ class_name Player
 
 @export var camera_3d : Camera3D
 @export var animation_player : AnimationPlayer
- 
-# Export sprite to add in battle scene
-@export var player_sprite : Sprite3D
 
 # State machine
-enum States {idle, running, walking}
+enum States {idle, walking}
 
 var state : States = States.idle : set = set_state
 
-const speed : int = 4 # Movement speed
+const speed : float = 3.25 # Movement speed
 
 var direction : Vector2
 
@@ -38,17 +35,15 @@ func _physics_process(_delta: float) -> void :
 	velocity.z = (direction.y * speed)
 	
 	# Toggle between walking and running state
-	if velocity.x == 0 and velocity.z == 0:
+	if velocity.x == 0 and velocity.z == 0 :
+		
 		moving = false
 		state = States.idle
 	
-	elif velocity.x < 200 or velocity.z < 200:
+	else :
+		
 		moving = true
 		state = States.walking
-	
-	elif velocity.x >= 200 or velocity.z >= 200:
-		moving = true
-		state = States.running
 	
 	move_and_slide()
 
@@ -64,7 +59,3 @@ func set_state(new_state : States) -> void :
 		
 		moving = false
 		animation_player.play("idle")
-	
-	elif state == States.running :
-		
-		animation_player.play("run")

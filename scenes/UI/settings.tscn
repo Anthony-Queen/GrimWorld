@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://bgf0smhaiknod" path="res://Scripts/UI/settings.gd" id="1_t8pki"]
 
-
 [sub_resource type="LabelSettings" id="LabelSettings_feeb8"]
 font_size = 120
 
@@ -122,6 +121,6 @@ offset_bottom = 39.0
 item_count = 1
 popup/item_0/id = 0
 
-[connection signal="button_up" from="Label/Button" to="." method="_on_button_button_up"]
+[connection signal="button_up" from="Label/Button" to="." method="_on_exit_button_up"]
 [connection signal="value_changed" from="VBoxContainer/Label2/Brightness" to="." method="_on_brightness_value_changed"]
 [connection signal="value_changed" from="VBoxContainer/Label5/MasterVolume" to="." method="_on_master_volume_value_changed"]
