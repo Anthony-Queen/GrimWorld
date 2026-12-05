@@ -1,6 +1,10 @@
 
 
-
+to do :
+	
+	make ui entities scale position on aspect ratio change
+	set game to 16:9 ratio
+	
 
 
 

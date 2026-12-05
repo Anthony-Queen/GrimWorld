@@ -50,8 +50,8 @@ shape = SubResource("BoxShape3D_g2els")
 [node name="PlayerSprite" type="Sprite3D" parent="." unique_id=826601590]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 gi_mode = 0
-billboard = 1
 shaded = true
+alpha_cut = 2
 texture_filter = 0
 texture = ExtResource("2_cni87")
 
@@ -65,9 +65,9 @@ autoplay = &"idle"
 shape = SubResource("BoxShape3D_qhqgy")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=459222740]
-transform = Transform3D(1, 0, 0, 0, 0.92710537, 0.37480077, 0, -0.37480077, 0.92710537, 0, 1, 2.5)
+transform = Transform3D(1, 0, 0, 0, 0.92710537, 0.37480077, 0, -0.37480077, 0.92710537, 0, 2, 3.5)
 current = true
-fov = 85.0
+far = 20.0
 
 [node name="Timer" type="Timer" parent="." unique_id=1471376526]
 ignore_time_scale = true

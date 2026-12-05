@@ -15,7 +15,8 @@ var player : Player
 func _ready() -> void :
 	
 	Globals.audio_stream_player = $AudioStreamPlayer
-	Globals.world_environment = $CanvasEnvironment.get_environment()
+	Globals.world_environment = $CanvasEnvironment.environment
+	
 	
 	# Connect to battle signal
 	Globals.connect("entered_battle", _on_battle_entered)
