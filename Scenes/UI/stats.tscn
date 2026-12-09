@@ -5,69 +5,78 @@
 [ext_resource type="Texture2D" uid="uid://ceo2stlxgsbj5" path="res://Assets/Bars/health_bar.png" id="3_w48ma"]
 [ext_resource type="Texture2D" uid="uid://befhafdb5kvh4" path="res://Assets/Bars/mana_bar.png" id="4_fa1ao"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vvvpr"]
+bg_color = Color(0.3618, 0.48507994, 0.67, 0.76862746)
+shadow_size = 3
+shadow_offset = Vector2(1, -1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kpsoi"]
-bg_color = Color(0, 0, 0, 0.21960784)
-
-[sub_resource type="LabelSettings" id="LabelSettings_r85cf"]
-font_size = 6
-
-[node name="Stats" type="Panel" unique_id=1358228673 node_paths=PackedStringArray("health", "mana")]
-anchors_preset = -1
-anchor_right = 0.15200001
-anchor_bottom = 0.116000004
-offset_right = -0.104003906
-offset_bottom = -0.16799927
-theme_override_styles/panel = SubResource("StyleBoxFlat_kpsoi")
+[node name="Stats" type="Control" unique_id=206058744 node_paths=PackedStringArray("health", "mana")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 200.0
+offset_bottom = 100.0
 script = ExtResource("1_ybc7q")
-health = NodePath("Health")
-mana = NodePath("Mana")
+health = NodePath("VBoxContainer/HSplitContainer/TextureProgressBar")
+mana = NodePath("VBoxContainer/HSplitContainer2/TextureProgressBar")
 
-[node name="Label" type="Label" parent="." unique_id=1604069753]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 0.34800002
-offset_bottom = 0.031999588
+[node name="Panel" type="Panel" parent="." unique_id=164861840]
+modulate = Color(1, 1, 1, 0.4627451)
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 100.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_vvvpr")
+
+[node name="Label" type="Label" parent="." unique_id=1623174923]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 34.0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 24
 text = "Hikari"
 horizontal_alignment = 1
 
-[node name="Health" type="TextureProgressBar" parent="." unique_id=1186429030]
-layout_mode = 1
-anchors_preset = -1
-offset_left = 22.0
-offset_top = 37.0
-offset_right = 146.0
-offset_bottom = 42.0
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1078479337]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 195.0
+offset_bottom = 100.0
+
+[node name="HSplitContainer" type="HSplitContainer" parent="VBoxContainer" unique_id=1760034380]
+layout_mode = 2
+size_flags_vertical = 10
+size_flags_stretch_ratio = 1.75
+
+[node name="Label2" type="Label" parent="VBoxContainer/HSplitContainer" unique_id=1128681387]
+layout_mode = 2
+size_flags_vertical = 10
+size_flags_stretch_ratio = 1.85
+theme_override_font_sizes/font_size = 12
+text = "HP"
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="VBoxContainer/HSplitContainer" unique_id=1074616821]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+size_flags_vertical = 4
 value = 100.0
+nine_patch_stretch = true
 texture_over = ExtResource("2_jo3ji")
 texture_progress = ExtResource("3_w48ma")
 
-[node name="Label" type="Label" parent="Health" unique_id=419106311]
-layout_mode = 0
-offset_left = -15.0
-offset_top = -3.0
-offset_right = -6.0
-offset_bottom = 6.0
-text = "HP : "
-label_settings = SubResource("LabelSettings_r85cf")
+[node name="HSplitContainer2" type="HSplitContainer" parent="VBoxContainer" unique_id=1479209872]
+layout_mode = 2
+size_flags_vertical = 2
 
-[node name="Mana" type="TextureProgressBar" parent="." unique_id=45482719]
-layout_mode = 1
-anchors_preset = -1
-offset_left = 22.0
-offset_top = 46.0
-offset_right = 146.0
-offset_bottom = 51.0
+[node name="Label3" type="Label" parent="VBoxContainer/HSplitContainer2" unique_id=58230409]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_font_sizes/font_size = 12
+text = "MP"
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="VBoxContainer/HSplitContainer2" unique_id=2120186976]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+size_flags_vertical = 4
 value = 100.0
+nine_patch_stretch = true
 texture_over = ExtResource("2_jo3ji")
 texture_progress = ExtResource("4_fa1ao")
-
-[node name="Label" type="Label" parent="Mana" unique_id=1545440413]
-layout_mode = 0
-offset_left = -15.0
-offset_top = -3.0
-offset_right = -6.0
-offset_bottom = 6.0
-text = "MP : "
-label_settings = SubResource("LabelSettings_r85cf")

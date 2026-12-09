@@ -11,18 +11,24 @@ func set_texts(node_name : String) -> void :
 	
 	attack_or_spell = node_name
 	
+	var attacks_spells : Variant = SaveData.player_data.get("character" + str(battle.char_attacking.get_index()) + "_data").get(node_name)
+	
 	var n : int = 0
 	
 	for i in self.get_child(0).get_children() :
 		
-		if SaveData.player_data.get("character" + str(battle.char_attacking.get_index()) + "_data").get(node_name).size() > n :
+		if attacks_spells.size() > n :
+			
+			var attack_spell_resource : Resource = ResourceLoader.load("res://AttacksResources/" + node_name + "/" + attacks_spells[n] + ".tres")
+			
 			i.disabled = false
 			i.flat = false
-			i.text = SaveData.player_data.get("character" + str(battle.char_attacking.get_index()) + "_data").get(node_name)[n]
+			i.text = attacks_spells[n]
+			i.get_child(0).text = "(" + str(attack_spell_resource.type) + ")"
 		
 		else :
-			i.disabled = true
-			i.flat = true
+			
+			i.queue_free()
 		
 		n += 1
 
@@ -37,9 +43,9 @@ func fade_in_left_right() :
 	var t1 = get_tree().create_tween()
 	var t2 = get_tree().create_tween()
 	
-	t1.tween_property(self, "size", Vector2(134, 175), 0.25)
+	t1.tween_property(self, "size", Vector2(390, 0), 0.25)
 	t1.set_parallel()
-	t1.tween_property(back_button, "size", Vector2(33, 31), 0.25)
+	t1.tween_property(back_button, "size", Vector2(96, 53), 0.25)
 	
 	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0), 0.25)
 	t2.set_parallel()
@@ -56,13 +62,13 @@ func fade_out_right_left() :
 	var t1 = get_tree().create_tween()
 	var t2 = get_tree().create_tween()
 	
-	t1.tween_property(self, "size", Vector2(0, 175), 0.25)
+	t1.tween_property(self, "size", Vector2(0, 0), 0.25)
 	t1.set_parallel()
-	t1.tween_property(back_button, "size", Vector2(0, 31), 0.25)
+	t1.tween_property(back_button, "size", Vector2(0, 53), 0.25)
 	
-	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0, 0.0), 0.25)
+	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0, 0.0), 0.30)
 	t2.set_parallel()
-	t2.tween_property(back_button, "modulate", Color(1.0, 1.0, 1.0, 0.0), 0.25)
+	t2.tween_property(back_button, "modulate", Color(1.0, 1.0, 1.0, 0.0), 0.30)
 	
 	await t2.finished
 	self.visible = false

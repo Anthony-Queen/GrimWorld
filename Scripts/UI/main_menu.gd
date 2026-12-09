@@ -1,4 +1,4 @@
-extends Control
+extends AspectRatioContainer
 
 
 # Start soundtrack and calc save files

@@ -7,9 +7,9 @@ class_name Character
 
 @export var stats : Stats # Export battle hud stats
 
-@onready var animation_player : AnimationPlayer = $AnimationPlayer
-@onready var enemies : Node3D = $"../../Enemies"
-@onready var battle_hud : Control = $"../../battle HUD"
+@export var animation_player : AnimationPlayer
+@export var enemies : Node3D
+@export var battle_hud : Control
 
 # Combat statevariables
 var dead : bool = false
@@ -58,7 +58,7 @@ func _process(_delta : float) -> void :
 		
 		self.position = attacking_position
 		
-		battle_hud.get_child(1).visible = true
+		battle_hud.get_child(0).visible = true
 	
 	# Change turn if deaad
 	elif your_turn and dead :

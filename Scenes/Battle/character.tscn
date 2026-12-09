@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://b6safnvxbrvhl" path="res://Scripts/Battle/character.gd" id="1_agfs1"]
 
-
 [sub_resource type="Animation" id="Animation_lrhn5"]
 length = 0.001
 
@@ -49,12 +48,13 @@ _data = {
 &"spare": SubResource("Animation_a5ia6")
 }
 
-[node name="Character" type="Sprite3D" unique_id=1078168755]
+[node name="Character" type="Sprite3D" unique_id=1078168755 node_paths=PackedStringArray("animation_player")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 billboard = 1
 shaded = true
 texture_filter = 0
 script = ExtResource("1_agfs1")
+animation_player = NodePath("AnimationPlayer")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=283846898]
 libraries/ = SubResource("AnimationLibrary_lrhn5")

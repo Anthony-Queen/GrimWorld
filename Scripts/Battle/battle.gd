@@ -25,6 +25,7 @@ func _ready() -> void :
 	get_parent().battle = self
 	self.connect("turn_changed", _on_turn_changed)
 	self.connect("battle_won", get_parent()._on_battle_won)
+	calc_speed_and_turns()
 
 
 # Called whenever a character or enemy finishes their action
@@ -40,7 +41,7 @@ func _on_turn_changed(cur_char : Sprite3D) -> void :
 	# If the current node is a character, the action panel is hidden
 	if cur_char.class_name_ == "Character" :
 		
-		await cur_char.battle_hud.get_child(1).fade_out_right_left()
+		await cur_char.battle_hud.get_child(0).fade_out_right_left()
 	
 	# If an enemy attacked, resets it
 	else :

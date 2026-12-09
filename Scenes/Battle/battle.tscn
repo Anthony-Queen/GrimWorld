@@ -24,41 +24,49 @@ metadata/_editor_floor_ = Vector3(0, -1, 0)
 [node name="Characters" type="Node3D" parent="." unique_id=1458350712]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
 
-[node name="Character1" parent="Characters" unique_id=1078168755 node_paths=PackedStringArray("battle", "stats") instance=ExtResource("2_a12nh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 3)
+[node name="Character1" parent="Characters" unique_id=1078168755 node_paths=PackedStringArray("battle", "stats", "enemies", "battle_hud") instance=ExtResource("2_a12nh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
 gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("3_en5gs")
 region_rect = Rect2(360.428, 224.608, 30.224, 41.494)
 battle = NodePath("../..")
-stats = NodePath("../../battle HUD/VBoxContainer/MarginContainer/Stats")
+stats = NodePath("../../battle HUD/StatsContainer/AspectRatioContainer/Stats")
+enemies = NodePath("../../Enemies")
+battle_hud = NodePath("../../battle HUD/PanelsContainer")
 
-[node name="Character2" parent="Characters" unique_id=827284948 node_paths=PackedStringArray("battle", "stats") instance=ExtResource("2_a12nh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 6)
+[node name="Character2" parent="Characters" unique_id=827284948 node_paths=PackedStringArray("battle", "stats", "enemies", "battle_hud") instance=ExtResource("2_a12nh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7, 0, 5.7)
 gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("3_en5gs")
 region_rect = Rect2(0, 224.608, 30.224, 41.494)
 battle = NodePath("../..")
-stats = NodePath("../../battle HUD/VBoxContainer/MarginContainer2/Stats")
+stats = NodePath("../../battle HUD/StatsContainer/AspectRatioContainer2/Stats2")
+enemies = NodePath("../../Enemies")
+battle_hud = NodePath("../../battle HUD/PanelsContainer")
 
-[node name="Character3" parent="Characters" unique_id=193541527 node_paths=PackedStringArray("battle", "stats") instance=ExtResource("2_a12nh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0, 8)
+[node name="Character3" parent="Characters" unique_id=193541527 node_paths=PackedStringArray("battle", "stats", "enemies", "battle_hud") instance=ExtResource("2_a12nh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 7.5)
 gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("3_en5gs")
 region_rect = Rect2(0, 224.608, 30.224, 41.494)
 battle = NodePath("../..")
-stats = NodePath("../../battle HUD/VBoxContainer/MarginContainer3/Stats")
+stats = NodePath("../../battle HUD/StatsContainer/AspectRatioContainer3/Stats3")
+enemies = NodePath("../../Enemies")
+battle_hud = NodePath("../../battle HUD/PanelsContainer")
 
-[node name="Character4" parent="Characters" unique_id=442130340 node_paths=PackedStringArray("battle", "stats") instance=ExtResource("2_a12nh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 10)
+[node name="Character4" parent="Characters" unique_id=442130340 node_paths=PackedStringArray("battle", "stats", "enemies", "battle_hud") instance=ExtResource("2_a12nh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0, 9)
 gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("3_en5gs")
 region_rect = Rect2(0, 224.608, 30.224, 41.494)
 battle = NodePath("../..")
-stats = NodePath("../../battle HUD/VBoxContainer/MarginContainer4/Stats")
+stats = NodePath("../../battle HUD/StatsContainer/AspectRatioContainer4/Stats4")
+enemies = NodePath("../../Enemies")
+battle_hud = NodePath("../../battle HUD/PanelsContainer")
 
 [node name="Enemies" type="Node3D" parent="." unique_id=288694802]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 0)
@@ -96,28 +104,29 @@ battle = NodePath("../..")
 camera_3d = NodePath("../../Camera3D")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1291772543]
-transform = Transform3D(0.9945219, 0, -0.104528464, 0, 1, 0, 0.104528464, 0, 0.9945219, -2, 3, 20)
+transform = Transform3D(0.9945219, 0, -0.10452845, 0, 1, 0, 0.10452845, 0, 0.9945219, -1.9999924, 3, 20)
 current = true
 fov = 50.0
 far = 30.0
 
 [node name="battle HUD" parent="." unique_id=1109364801 instance=ExtResource("4_a12nh")]
 
-[node name="PanelContainer" parent="battle HUD" index="1" unique_id=472318959 node_paths=PackedStringArray("battle", "camera_3d")]
-battle = NodePath("../..")
-camera_3d = NodePath("../../Camera3D")
+[node name="PanelContainer" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="0" unique_id=472318959 node_paths=PackedStringArray("battle", "camera_3d")]
+battle = NodePath("../../..")
+camera_3d = NodePath("../../../Camera3D")
 
-[node name="PanelContainer2" parent="battle HUD" index="2" unique_id=1762642648 node_paths=PackedStringArray("battle")]
-battle = NodePath("../..")
+[node name="PanelContainer2" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="1" unique_id=1762642648 node_paths=PackedStringArray("battle")]
+battle = NodePath("../../..")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=480144355]
-transform = Transform3D(0.9961947, -0.037384164, 0.07873086, 0, 0.90333533, 0.42893517, -0.08715574, -0.42730296, 0.8998979, 101.291336, 30.233032, 145.89412)
+[node name="Button" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="2" unique_id=2056322986]
+offset_right = 131.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=741302684]
+transform = Transform3D(0.64278764, 0.3830222, -0.6634139, 0, 0.8660253, 0.49999997, 0.76604444, -0.3213938, 0.55667037, 0, 0, 0)
 light_color = Color(1, 0.9098039, 0.7607843, 1)
 light_energy = 0.1
 light_angular_distance = 3.0
 shadow_enabled = true
-shadow_blur = 4.0
-directional_shadow_blend_splits = true
-sky_mode = 1
+directional_shadow_mode = 0
 
 [editable path="battle HUD"]

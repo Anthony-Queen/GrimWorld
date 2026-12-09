@@ -1,4 +1,4 @@
-extends Control
+extends AspectRatioContainer
 
 
 # Instantiate world scene and load save

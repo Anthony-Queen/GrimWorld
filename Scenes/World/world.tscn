@@ -12,13 +12,13 @@
 script = ExtResource("1_k0juu")
 
 [node name="Player" parent="." unique_id=541045291 instance=ExtResource("1_nnsk1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
 
 [node name="Timer" parent="Player" index="5" unique_id=1471376526]
 autostart = true
 
 [node name="NPC" parent="." unique_id=1377674737 instance=ExtResource("2_4wyf3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10026896, -3.439331)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, -3.439)
 
 [node name="GridMap" type="GridMap" parent="." unique_id=2059141998]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.5, 0)
@@ -37,15 +37,13 @@ script = ExtResource("5_71j4m")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1830782403]
 shape = SubResource("WorldBoundaryShape3D_k0juu")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1861998164]
-transform = Transform3D(0.9961947, -0.03738416, 0.07873085, 0, 0.9033353, 0.42893514, -0.08715574, -0.42730293, 0.8998978, 30.378159, 30.233032, 145.89412)
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1993333437]
+transform = Transform3D(0.8660254, -0.24999996, 0.43301266, 0, 0.8660252, 0.49999997, -0.5, -0.4330126, 0.74999994, 0, 0, 0)
 light_color = Color(1, 0.9098039, 0.7607843, 1)
 light_energy = 0.1
 light_angular_distance = 3.0
 shadow_enabled = true
-shadow_blur = 4.0
-directional_shadow_blend_splits = true
-sky_mode = 1
+directional_shadow_mode = 0
 
 [connection signal="timeout" from="Player/Timer" to="Area3D" method="_on_timer_timeout"]
 

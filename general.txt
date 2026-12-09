@@ -1,13 +1,4 @@
 
-
-to do :
-	
-	make ui entities scale position on aspect ratio change
-	set game to 16:9 ratio
-	
-
-
-
 To-Do List: (Priorities first)
 	
 	- Make Spawn Map
@@ -18,8 +9,3 @@ To-Do List: (Priorities first)
 	- Draw RPG Battlefield, Main Charachter, and NPC's
 	- Draw Spawn
 	- Add Sanity System
-
-
-hear me out, every enemy has is own id, when you enter battle you take that id (in case of a random encouter its created randomly form x to z) 
-and you pass it as an argument (array since it could be more than 1) to the "battle entered" signal
-wich uses that array to fetch the enemies sprites and stats... what do you think about it ?

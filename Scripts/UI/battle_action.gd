@@ -13,7 +13,7 @@ func _on_visibility_changed() -> void :
 	disable_buttons(false)
 	
 	if battle.char_attacking.class_name_ == "Character" :
-		self.position = camera_3d.unproject_position(battle.char_attacking.position) + offset
+		get_parent().position = camera_3d.unproject_position(battle.char_attacking.position) + offset
 		
 	await fade_in_left_right()
 
@@ -68,7 +68,7 @@ func fade_in_left_right() :
 	var t1 = get_tree().create_tween()
 	var t2 = get_tree().create_tween()
 	
-	t1.tween_property(self, "size", Vector2(100, 175), 0.3)
+	t1.tween_property(self, "size", Vector2(225, 0), 0.3)
 	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0), 0.3)
 	
 	await t2.finished
@@ -84,7 +84,7 @@ func fade_out_right_left() :
 	var t1 = get_tree().create_tween()
 	var t2 = get_tree().create_tween()
 	
-	t1.tween_property(self, "size", Vector2(0, 175), 0.3)
+	t1.tween_property(self, "size", Vector2(0, 0), 0.3)
 	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0, 0.0), 0.3)
 	
 	await t2.finished
