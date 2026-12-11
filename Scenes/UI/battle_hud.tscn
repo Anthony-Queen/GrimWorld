@@ -20,8 +20,6 @@ border_width_right = 2
 border_width_bottom = 2
 border_blend = true
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_d7af4"]
-
 [node name="battle HUD" type="Control" unique_id=1356573050]
 layout_mode = 3
 anchors_preset = 15
@@ -350,11 +348,6 @@ theme_override_font_sizes/font_size = 32
 text = "←"
 flat = true
 clip_text = true
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=132941261]
-z_index = -1
-texture = SubResource("ViewportTexture_d7af4")
-centered = false
 
 [connection signal="visibility_changed" from="PanelsContainer/PanelContainer" to="PanelsContainer/PanelContainer" method="_on_visibility_changed"]
 [connection signal="button_up" from="PanelsContainer/PanelContainer/VBoxContainer/attacks" to="PanelsContainer/PanelContainer" method="_on_attack_spell_pressed" flags=18]

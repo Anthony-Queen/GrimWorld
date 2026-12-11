@@ -8,19 +8,43 @@
 [sub_resource type="Shader" id="Shader_w48ma"]
 code = "shader_type canvas_item;
 
+uniform float bluish = 0.5;
+
+float parabola(float y, float k) {
+	
+	  return pow(5.0 * y * (1.0 - y), k);
+}
+
 void vertex() {
-	/*VERTEX += vec2(cos(TIME)*100.0, sin(TIME)*100.0)*/
+	//VERTEX += vec2(cos(TIME)*100.0, sin(TIME)*100.0);
 }
 
 void fragment() {
 	
-	float cords = (UV.x / 2.0);
+	float y = asin(UV.x) / 3.0;
+	float x = 2.0 - parabola(UV.y, 0.3);
 	
-	COLOR = vec4(0.0, 0.0, 0.0, cords);
+	COLOR = vec4(0.0, 0.0, 0.0, y);
+	COLOR.b = bluish;
+	
+	if (UV.x > 0.99) {
+		
+		COLOR *= vec4(1.0, 1.0, 1.0, 1.1);
+	}
+	
+	COLOR *= vec4(1.0, 1.0, 1.0, x - 0.5);
 }"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jo3ji"]
 shader = SubResource("Shader_w48ma")
+shader_parameter/bluish = 0.1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo3ji"]
+corner_radius_top_left = 1
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 1
+corner_detail = 20
 
 [node name="Stats" type="Control" unique_id=206058744 node_paths=PackedStringArray("health", "mana")]
 layout_mode = 3
@@ -36,6 +60,7 @@ material = SubResource("ShaderMaterial_jo3ji")
 layout_mode = 0
 offset_right = 200.0
 offset_bottom = 100.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jo3ji")
 
 [node name="Label" type="Label" parent="." unique_id=1623174923]
 layout_mode = 0

@@ -1,2 +1,6 @@
 res://Scenes/UI/stats.tscn
+res://Scenes/Battle/battle.tscn
 res://Scenes/UI/battle_hud.tscn
+res://Scripts/UI/battle_action.gd
+res://Scenes/UI/Dialoguechoices.tscn
+res://Scripts/UI/DialogueChoices.gd

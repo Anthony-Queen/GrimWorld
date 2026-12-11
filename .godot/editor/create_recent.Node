@@ -1,14 +1,14 @@
+Label
+Panel
 SubViewport
 Sprite2D
 WorldEnvironment
 SubViewportContainer
 MeshInstance3D
-Label
 Control
 AspectRatioContainer
 VBoxContainer
 TextureProgressBar
 HSplitContainer
-Panel
 HBoxContainer
 FoldableContainer
