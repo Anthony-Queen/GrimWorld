@@ -8,6 +8,9 @@
 [ext_resource type="PackedScene" uid="uid://cnt8n12pxpwf2" path="res://Scenes/UI/battle_hud.tscn" id="4_a12nh"]
 [ext_resource type="Texture2D" uid="uid://cijvxv7b5aagb" path="res://Assets/Original/Enemies & NPCs/MaleOrkind.png" id="5_vvvpr"]
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_vvvpr"]
+viewport_path = NodePath("../SubViewport")
+
 [node name="Battle" type="Node3D" unique_id=836362756 node_paths=PackedStringArray("characters_node", "enemies_node")]
 script = ExtResource("1_vvvpr")
 characters_node = NodePath("Characters")
@@ -77,7 +80,7 @@ gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("5_vvvpr")
 battle = NodePath("../..")
-camera_3d = NodePath("../../Camera3D")
+camera_3d = NodePath("../../SubViewport/Camera3D")
 
 [node name="Enemy2" parent="Enemies" unique_id=1148290990 node_paths=PackedStringArray("battle", "camera_3d") instance=ExtResource("3_lpir7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.25, 0, 6.5)
@@ -85,7 +88,7 @@ gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("5_vvvpr")
 battle = NodePath("../..")
-camera_3d = NodePath("../../Camera3D")
+camera_3d = NodePath("../../SubViewport/Camera3D")
 
 [node name="Enemy3" parent="Enemies" unique_id=1009900834 node_paths=PackedStringArray("battle", "camera_3d") instance=ExtResource("3_lpir7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 0, 9)
@@ -93,7 +96,7 @@ gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("5_vvvpr")
 battle = NodePath("../..")
-camera_3d = NodePath("../../Camera3D")
+camera_3d = NodePath("../../SubViewport/Camera3D")
 
 [node name="Enemy4" parent="Enemies" unique_id=1074136969 node_paths=PackedStringArray("battle", "camera_3d") instance=ExtResource("3_lpir7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 9.5)
@@ -101,25 +104,22 @@ gi_mode = 0
 alpha_cut = 2
 texture = ExtResource("5_vvvpr")
 battle = NodePath("../..")
-camera_3d = NodePath("../../Camera3D")
-
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1291772543]
-transform = Transform3D(0.9945219, 0, -0.10452845, 0, 1, 0, 0.10452845, 0, 0.9945219, -1.9999924, 3, 20)
-current = true
-fov = 50.0
-far = 30.0
+camera_3d = NodePath("../../SubViewport/Camera3D")
 
 [node name="battle HUD" parent="." unique_id=1109364801 instance=ExtResource("4_a12nh")]
 
 [node name="PanelContainer" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="0" unique_id=472318959 node_paths=PackedStringArray("battle", "camera_3d")]
 battle = NodePath("../../..")
-camera_3d = NodePath("../../../Camera3D")
+camera_3d = NodePath("../../../SubViewport/Camera3D")
 
 [node name="PanelContainer2" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="1" unique_id=1762642648 node_paths=PackedStringArray("battle")]
 battle = NodePath("../../..")
 
 [node name="Button" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="2" unique_id=2056322986]
 offset_right = 131.0
+
+[node name="Sprite2D" parent="battle HUD" index="2" unique_id=132941261]
+texture = SubResource("ViewportTexture_vvvpr")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=741302684]
 transform = Transform3D(0.64278764, 0.3830222, -0.6634139, 0, 0.8660253, 0.49999997, 0.76604444, -0.3213938, 0.55667037, 0, 0, 0)
@@ -128,5 +128,14 @@ light_energy = 0.1
 light_angular_distance = 3.0
 shadow_enabled = true
 directional_shadow_mode = 0
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=935917790]
+size = Vector2i(1920, 1080)
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=1291772543]
+transform = Transform3D(0.9945219, 0, -0.10452845, 0, 1, 0, 0.10452845, 0, 0.9945219, -1.9999924, 3, 20)
+current = true
+fov = 50.0
+far = 30.0
 
 [editable path="battle HUD"]

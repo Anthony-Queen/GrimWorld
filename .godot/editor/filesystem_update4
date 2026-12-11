@@ -1,14 +1,2 @@
 res://Scenes/UI/stats.tscn
 res://Scenes/UI/battle_hud.tscn
-res://Scripts/UI/stats.gd
-res://Scripts/Battle/character.gd
-res://Scenes/Battle/battle.tscn
-res://Scripts/UI/battle_action.gd
-res://Scenes/Battle/character.tscn
-res://Scripts/UI/skill_box.gd
-res://Scripts/Battle/battle.gd
-res://Scenes/main_scene.tscn
-res://Scenes/World/world.tscn
-res://Assets/MeshLibrary & Resources/basic_library.meshlib
-res://general.txt
-res://Scenes/World/player.tscn
