@@ -3,7 +3,7 @@ extends PanelContainer
 @export var battle: Node3D
 
 @export var back_button : Button
-@export var action_box : PanelContainer
+@export var action_box : Control
 
 var attack_or_spell : String 
 

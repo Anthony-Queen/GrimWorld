@@ -1,46 +1,11 @@
 [gd_scene format=3 uid="uid://b5q7lw3fcmoh3"]
 
 [ext_resource type="Script" uid="uid://c0ljc3cvtm5ig" path="res://Scripts/UI/DialogueChoices.gd" id="1_dr3ll"]
+[ext_resource type="Shader" uid="uid://cbbls2mob4yop" path="res://Shaders/2D_Shaders/fade_out-in.gdshader" id="2_4l0yd"]
 [ext_resource type="Texture2D" uid="uid://ca7r50b43dh25" path="res://Assets/Original/UI/BoxyBox.png" id="2_hj3ci"]
 
-[sub_resource type="Shader" id="Shader_e0eil"]
-code = "shader_type canvas_item;
-
-uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_linear_mipmap;
-
-uniform float blur_lod : hint_range(0.0, 5.0) = 3.5;
-
-uniform float bluish = 0.3;
-
-float parabola(float y, float k) {
-	
-	  return pow(5.0 * y * (1.0 - y), k);
-}
-
-void vertex() {
-	//VERTEX += vec2(cos(TIME)*100.0, sin(TIME)*100.0);
-}
-
-void fragment() {
-	
-	float y = 2.0 - parabola(UV.x, 0.1);
-	float x = 2.0 - parabola(UV.y, 0.1);
-	
-	COLOR = vec4(0.0, 0.0, 0.0, y - 0.5);
-	
-	COLOR.b = bluish;
-	
-	COLOR *= vec4(1.0, 1.0, 1.0, x - 0.5);
-	
-	vec3 bg = textureLod(screen_texture, SCREEN_UV, blur_lod).rgb;
-	vec4 src = COLOR;
-	
-	COLOR.rgb = mix(bg, src.rgb, src.a);
-	COLOR.a = 1.0;
-}"
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c3xqk"]
-shader = SubResource("Shader_e0eil")
+shader = ExtResource("2_4l0yd")
 shader_parameter/blur_lod = 3.5
 shader_parameter/bluish = 0.5
 

@@ -2,42 +2,14 @@
 
 [ext_resource type="Script" uid="uid://b0au6f41xj7x5" path="res://Scripts/UI/stats.gd" id="1_ybc7q"]
 [ext_resource type="Texture2D" uid="uid://tbxpifohs1qa" path="res://Assets/Bars/border.png" id="2_jo3ji"]
+[ext_resource type="Shader" uid="uid://b26atfn4fgoes" path="res://Shaders/2D_Shaders/fade_right-left.gdshader" id="2_w48ma"]
 [ext_resource type="Texture2D" uid="uid://ceo2stlxgsbj5" path="res://Assets/Bars/health_bar.png" id="3_w48ma"]
 [ext_resource type="Texture2D" uid="uid://befhafdb5kvh4" path="res://Assets/Bars/mana_bar.png" id="4_fa1ao"]
 
-[sub_resource type="Shader" id="Shader_w48ma"]
-code = "shader_type canvas_item;
-
-uniform float bluish = 0.5;
-
-float parabola(float y, float k) {
-	
-	  return pow(5.0 * y * (1.0 - y), k);
-}
-
-void vertex() {
-	//VERTEX += vec2(cos(TIME)*100.0, sin(TIME)*100.0);
-}
-
-void fragment() {
-	
-	float y = asin(UV.x) / 3.0;
-	float x = 2.0 - parabola(UV.y, 0.3);
-	
-	COLOR = vec4(0.0, 0.0, 0.0, y);
-	COLOR.b = bluish;
-	
-	if (UV.x > 0.99) {
-		
-		COLOR *= vec4(1.0, 1.0, 1.0, 1.1);
-	}
-	
-	COLOR *= vec4(1.0, 1.0, 1.0, x - 0.5);
-}"
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_jo3ji"]
-shader = SubResource("Shader_w48ma")
-shader_parameter/bluish = 0.1
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w48ma"]
+shader = ExtResource("2_w48ma")
+shader_parameter/blur_lod = 3.5
+shader_parameter/bluish = 0.5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo3ji"]
 corner_radius_top_left = 1
@@ -56,7 +28,7 @@ health = NodePath("VBoxContainer/HSplitContainer/TextureProgressBar")
 mana = NodePath("VBoxContainer/HSplitContainer2/TextureProgressBar")
 
 [node name="Panel" type="Panel" parent="." unique_id=164861840]
-material = SubResource("ShaderMaterial_jo3ji")
+material = SubResource("ShaderMaterial_w48ma")
 layout_mode = 0
 offset_right = 200.0
 offset_bottom = 100.0

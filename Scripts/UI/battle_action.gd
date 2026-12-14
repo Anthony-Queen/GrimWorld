@@ -1,4 +1,6 @@
-extends PanelContainer
+
+
+extends Control
 
 @export var battle: Node3D
 
@@ -68,7 +70,7 @@ func fade_in_left_right() :
 	var t1 = get_tree().create_tween()
 	var t2 = get_tree().create_tween()
 	
-	t1.tween_property(self, "size", Vector2(225, 0), 0.3)
+	t1.tween_property(self, "size", Vector2(400, 180), 0.3)
 	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0), 0.3)
 	
 	await t2.finished

@@ -111,7 +111,7 @@ far = 30.0
 
 [node name="battle HUD" parent="." unique_id=1109364801 instance=ExtResource("4_a12nh")]
 
-[node name="PanelContainer" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="0" unique_id=472318959 node_paths=PackedStringArray("battle", "camera_3d")]
+[node name="PanelContainer" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="0" unique_id=1356542393 node_paths=PackedStringArray("battle", "camera_3d")]
 battle = NodePath("../../..")
 camera_3d = NodePath("../../../Camera3D")
 
