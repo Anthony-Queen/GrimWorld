@@ -115,7 +115,7 @@ func spells() -> void :
 	
 	var attack_resource : Resource = ResourceLoader.load("res://AttacksResources/spells/" + attack_type + ".tres")
 	
-	stats.mana.value -= 10
+	stats.mana.value -= attack_resource.mana_usage
 	SaveData.player_data.get("character" + str(self.get_index()) + "_data").mana = stats.mana.value 
 	
 	animation_player.play(attack_type)

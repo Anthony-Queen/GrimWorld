@@ -24,5 +24,5 @@ class_name CharacterData
 
 
 # Character's skills 
-@export var attacks : Array[String] = ["slash"]
-@export var spells : Array[String] = ["burn"]
+@export var attacks : Array[String] = ["Slash", "Cut"]
+@export var spells : Array[String] = ["Burn", "Fireball"]

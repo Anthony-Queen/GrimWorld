@@ -6,8 +6,10 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c3xqk"]
 shader = ExtResource("2_4l0yd")
-shader_parameter/blur_lod = 3.5
-shader_parameter/bluish = 0.5
+shader_parameter/blur_lod = 3.0000001425
+shader_parameter/bluish = 1.0
+shader_parameter/greenish = 0.7
+shader_parameter/reddish = 0.5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_awtvj"]
 corner_radius_top_left = 16
@@ -59,7 +61,8 @@ offset_top = -0.15799713
 offset_right = -0.19702148
 offset_bottom = -0.04600525
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 37
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
 text = "Do you wish to fight me ?"
 horizontal_alignment = 1
 vertical_alignment = 1

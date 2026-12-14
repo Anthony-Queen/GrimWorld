@@ -4,27 +4,26 @@ uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_l
 
 uniform float blur_lod : hint_range(0.0, 5.0) = 3.5;
 
-uniform float bluish = 0.5;
+uniform float bluish = 1;
+uniform float greenish = 0.7;
+uniform float reddish = 0.5;
 
 float parabola(float y, float k) {
 	
-	  return pow(5.0 * y * (1.0 - y), k);
+	  return pow(3.0 * y * (1.0 - y), k);
 }
 
 void fragment() {
 	
-	float y = asin(UV.x) / 3.0;
+	float y = asin(UV.x);
 	float x = 2.0 - parabola(UV.y, 0.3);
 	
 	COLOR = vec4(0.0, 0.0, 0.0, y);
 	COLOR.b = bluish;
+	COLOR.g = greenish;
+	COLOR.r = reddish;
 	
-	if (UV.x > 0.99) {
-		
-		COLOR *= vec4(1.0, 1.0, 1.0, 1.1);
-	}
-	
-	COLOR *= vec4(1.0, 1.0, 1.0, x - 0.5);
+	COLOR *= vec4(1.0, 1.0, 1.0, x);
 	
 	vec3 bg = textureLod(screen_texture, SCREEN_UV, blur_lod).rgb;
 	vec4 src = COLOR;

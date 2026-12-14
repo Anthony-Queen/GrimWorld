@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://dlshplccd67fm"]
+
+[ext_resource type="Script" uid="uid://dbvttd6wafjsm" path="res://Scripts/Data/attack_and_spells_attributes.gd" id="1_u05g8"]
+
+[resource]
+script = ExtResource("1_u05g8")
+damage = 200
+type = "Fire"
+mana_usage = 50

@@ -1,5 +1,5 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797229077
+::res://::1797252255
 general.txt::TextFile::-1::1796849077::0::1::::<><><>0<>0<><>::
 ::res://addons/::1796771360
 ::res://addons/godot_super-wakatime/::1797197598
@@ -43,8 +43,8 @@ DialogueBox.png::CompressedTexture2D::8973654513729796218::1796771360::179719759
 HandThingy.png::CompressedTexture2D::808635027849019904::1796771360::1797197596::1::::<><><>0<>0<>31eb0f284eee6a99f444bf7aa6281274<>res://.godot/imported/HandThingy.png-3a8c919111c5a8f8db569928442ce7a6.s3tc.ctex::
 Small-Dialogue-Box.png::CompressedTexture2D::1426771221862698919::1796771360::1797197596::1::::<><><>0<>0<>84bb470e25e8f311d5f952c57edcee04<>res://.godot/imported/Small-Dialogue-Box.png-eb9c1d65f53c8c058195ac19dacee254.s3tc.ctex::
 ::res://AttacksResources/::1796771360
-::res://AttacksResources/attacks/::1797197607
-slash.tres::Resource::5249526104581214159::1797197607::0::1::::<><><>0<>0<><>::uid://dbvttd6wafjsm::::res://Scripts/Data/attack_and_spells_attributes.gd
+::res://AttacksResources/attacks/::1797252255
+Slash.tres::Resource::5249526104581214159::1797197607::0::1::::<><><>0<>0<><>::uid://dbvttd6wafjsm::::res://Scripts/Data/attack_and_spells_attributes.gd
 ::res://AttacksResources/spells/::1797197607
 burn.tres::Resource::4655451471559973533::1797197607::0::1::::<><><>0<>0<><>::uid://dbvttd6wafjsm::::res://Scripts/Data/attack_and_spells_attributes.gd
 ::res://CharactersResources/::1797197607
@@ -56,15 +56,15 @@ burn.tres::Resource::4655451471559973533::1797197607::0::1::::<><><>0<>0<><>::ui
 enemy0.tres::Resource/Enemy_Stats::4987036327764691589::1797197607::0::1::::<><><>0<>0<><>::uid://ba12vnxqiw0nj::::res://Scripts/Data/enemies_attributes.gd<>uid://py6kfmavn38::::res://Assets/Original/Enemies & NPCs/BabyOrkind.png
 enemy1.tres::Resource/Enemy_Stats::3742762456199636633::1797197608::0::1::::<><><>0<>0<><>::uid://ba12vnxqiw0nj::::res://Scripts/Data/enemies_attributes.gd<>uid://cijvxv7b5aagb::::res://Assets/Original/Enemies & NPCs/MaleOrkind.png
 first_npc.tres::Resource/Enemy_Stats::6734121240174947233::1797197608::0::1::::<><><>0<>0<><>::uid://ba12vnxqiw0nj::::res://Scripts/Data/enemies_attributes.gd<>uid://qk62ygsjptjb::::res://Assets/Original/Enemies & NPCs/Main_Carachter.png
-::res://Scenes/::1797203327
-main_scene.tscn::PackedScene::5528095359617059043::1797203327::0::1::::<><><>0<>0<><>::uid://dop02csqna0ec::::res://Scripts/main_scene.gd
+::res://Scenes/::1797248262
+main_scene.tscn::PackedScene::5528095359617059043::1797248262::0::1::::<><><>0<>0<><>::uid://dop02csqna0ec::::res://Scripts/main_scene.gd
 mesh_lib.tscn::PackedScene::602514700781042273::1796771360::0::1::::<><><>0<>0<><>::uid://cvdkwbqjhbbnk::::res://Assets/MeshLibrary & Resources/floor_2.png<>uid://byiooiqd6mien::::res://Assets/MeshLibrary & Resources/wall_mid.png<>uid://bg48ro14r7fsl::::res://Assets/Original/TileMap/ShmollGrass.obj<>uid://dr7042v1us3na::::res://Assets/Original/TileMap/BigTallGrass.obj
 ::res://Scenes/Battle/::1797203145
 battle.tscn::PackedScene::2550912456225717706::1797203145::0::1::::<><><>0<>0<><>::uid://cxwui5qf8hwp::::res://Assets/MeshLibrary & Resources/basic_library.meshlib<>uid://b7eeerouaih8o::::res://Scripts/Battle/battle.gd<>uid://bnvtsw51tjj4a::::res://Scenes/Battle/character.tscn<>uid://qk62ygsjptjb::::res://Assets/Original/Enemies & NPCs/Main_Carachter.png<>uid://ba43cd1lwgtqt::::res://Scenes/Battle/enemy.tscn<>uid://cnt8n12pxpwf2::::res://Scenes/UI/battle_hud.tscn<>uid://cijvxv7b5aagb::::res://Assets/Original/Enemies & NPCs/MaleOrkind.png
 character.tscn::PackedScene::3343414554040540470::1797197601::0::1::::<><><>0<>0<><>::uid://b6safnvxbrvhl::::res://Scripts/Battle/character.gd
 enemy.tscn::PackedScene::2447991484210517999::1797197601::0::1::::<><><>0<>0<><>::uid://dmyv36ocxb8xg::::res://Scripts/Battle/enemy.gd<>uid://lrydoqqysqfg::::res://Assets/Original/UI/HandThingy.png<>uid://tbxpifohs1qa::::res://Assets/Bars/border.png<>uid://ceo2stlxgsbj5::::res://Assets/Bars/health_bar.png
-::res://Scenes/UI/::1797203325
-battle_hud.tscn::PackedScene::5726547796119521061::1797203325::0::1::::<><><>0<>0<><>::uid://f702d3kpp74::::res://Scripts/UI/battle_action.gd<>uid://c3rpqut2nedpx::::res://Scenes/UI/stats.tscn<>uid://c8xbs8g641lmq::::res://Scripts/UI/skill_box.gd<>uid://b3rflj328anct::::res://Shaders/2D_Shaders/fade_left-right.gdshader
+::res://Scenes/UI/::1797252212
+battle_hud.tscn::PackedScene::5726547796119521061::1797252212::0::1::::<><><>0<>0<><>::uid://f702d3kpp74::::res://Scripts/UI/battle_action.gd<>uid://c3rpqut2nedpx::::res://Scenes/UI/stats.tscn<>uid://c8xbs8g641lmq::::res://Scripts/UI/skill_box.gd<>uid://b3rflj328anct::::res://Shaders/2D_Shaders/fade_left-right.gdshader
 dialogue.tscn::PackedScene::6726526628769079953::1797197602::0::1::::<><><>0<>0<><>::uid://d0351qi6pxdg1::::res://Assets/Original/UI/DialogueBox.png<>uid://c5xfhlnf4kba5::::res://Scripts/UI/dialogue.gd
 Dialoguechoices.tscn::PackedScene::4527079823399074402::1797197647::0::1::::<><><>0<>0<><>::uid://c0ljc3cvtm5ig::::res://Scripts/UI/DialogueChoices.gd<>uid://cbbls2mob4yop::::res://Shaders/2D_Shaders/fade_out-in.gdshader<>uid://ca7r50b43dh25::::res://Assets/Original/UI/BoxyBox.png
 exit_menu.tscn::PackedScene::7828891241679664151::1797197603::0::1::::<><><>0<>0<><>::uid://so8btfnff40v::::res://Scripts/UI/exit_menu.gd<>uid://c3rpqut2nedpx::::res://Scenes/UI/stats.tscn<>uid://cx77fuqesbnlr::::res://Assets/Bars/Bar 3 Red0001.png<>uid://b07w8uvrhsrj::::res://Assets/Bars/Bar 3 Blue0001.png<>uid://0y1lqwla0evr::::res://Assets/Bars/Bar 3 Purple0001.png
@@ -92,8 +92,8 @@ enemies_attributes.gd::GDScript::2441772084847957527::1796771360::0::1::::Enemy_
 player_data.gd::GDScript::5158577804924953126::1796771360::0::1::::PlayerData<>Resource<><>0<>0<><>::
 save_data.gd::GDScript::2579474550027258776::1796771360::0::1::::<>Node<><>0<>0<><>::
 settings_data.gd::GDScript::1058977976197349675::1796771360::0::1::::Settings<>Resource<><>0<>0<><>::
-::res://Scripts/UI/::1797178207
-battle_action.gd::GDScript::12310901437478513::1797178207::0::1::::<>Control<><>0<>0<><>::
+::res://Scripts/UI/::1797249634
+battle_action.gd::GDScript::12310901437478513::1797247562::0::1::::<>Control<><>0<>0<><>::
 dialogue.gd::GDScript::6926304048497349154::1796771360::0::1::::<>NinePatchRect<><>0<>0<><>::
 DialogueChoices.gd::GDScript::6550822112877830974::1797020456::0::1::::<>Control<><>0<>0<><>::
 exit_menu.gd::GDScript::1294306926861865907::1796771360::0::1::::<>Control<><>0<>0<><>::
@@ -103,8 +103,8 @@ main_menu.gd::GDScript::1496491056316314752::1796775559::0::1::::<>AspectRatioCo
 mana.gd::GDScript::5587073191998077904::1796771360::0::1::::<>TextureProgressBar<><>0<>0<><>::
 selector.gd::GDScript::1722676946097730606::1796771360::0::1::::<>Sprite2D<><>0<>0<><>::
 settings.gd::GDScript::2819426344505975843::1796775559::0::1::::<>AspectRatioContainer<><>0<>0<><>::
-skill_box.gd::GDScript::7136648501055368404::1797163139::0::1::::<>PanelContainer<><>0<>0<><>::
-stats.gd::GDScript::4142411782738818788::1796825324::0::1::::Stats<>Control<><>0<>0<><>::
+skill_box.gd::GDScript::7136648501055368404::1797249634::0::1::::<>Control<><>0<>0<><>::
+stats.gd::GDScript::4142411782738818788::1797248043::0::1::::Stats<>Control<><>0<>0<><>::
 v_scroll_bar.gd::GDScript::2161845712491813445::1796771360::0::1::::<>VScrollBar<><>0<>0<><>::
 xp.gd::GDScript::1579835585356172211::1796771360::0::1::::<>TextureProgressBar<><>0<>0<><>::
 ::res://Scripts/World/::1796773527
@@ -113,7 +113,7 @@ player.gd::GDScript::605047740493339176::1796771360::0::1::::Player<>CharacterBo
 RandEncounters.gd::GDScript::2223593418288786719::1796773527::0::1::::<>Area3D<><>0<>0<><>::
 world.gd::GDScript::6934234788745858812::1796771360::0::1::::<>Node3D<><>0<>0<><>::
 ::res://Shaders/::1797151408
-::res://Shaders/2D_Shaders/::1797203139
-fade_left-right.gdshader::Shader::4387126473309355771::1797203139::0::1::::<><><>0<>0<><>::
+::res://Shaders/2D_Shaders/::1797246459
+fade_left-right.gdshader::Shader::4387126473309355771::1797246459::0::1::::<><><>0<>0<><>::
 fade_out-in.gdshader::Shader::4845796057295720707::1797159941::0::1::::<><><>0<>0<><>::
 fade_right-left.gdshader::Shader::4345549386403790770::1797158128::0::1::::<><><>0<>0<><>::

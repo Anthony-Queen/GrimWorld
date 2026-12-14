@@ -9,7 +9,9 @@
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_w48ma"]
 shader = ExtResource("2_w48ma")
 shader_parameter/blur_lod = 3.5
-shader_parameter/bluish = 0.5
+shader_parameter/bluish = 1.0
+shader_parameter/greenish = 0.7
+shader_parameter/reddish = 0.5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo3ji"]
 corner_radius_top_left = 1
@@ -58,6 +60,7 @@ size_flags_stretch_ratio = 1.75
 layout_mode = 2
 size_flags_vertical = 10
 size_flags_stretch_ratio = 1.85
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 12
 text = "HP"
 
@@ -77,6 +80,7 @@ size_flags_vertical = 2
 [node name="Label3" type="Label" parent="VBoxContainer/HSplitContainer2" unique_id=58230409]
 layout_mode = 2
 size_flags_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 12
 text = "MP"
 

@@ -4,5 +4,6 @@
 
 [resource]
 script = ExtResource("1_02yp6")
-damage = 50
-type = "physical"
+damage = 25
+type = "Physical"
+crit_chance = 25

@@ -22,9 +22,9 @@ corner_radius_top_right = 30
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_awtvj"]
 shader = ExtResource("3_qiw8s")
 shader_parameter/blur_lod = 2.000000095
-shader_parameter/bluish = 1.0
-shader_parameter/greenish = 0.7
-shader_parameter/reddish = 0.5
+shader_parameter/bluish = 0.9
+shader_parameter/greenish = 0.6
+shader_parameter/reddish = 0.4
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qbgpg"]
 bg_color = Color(0.60038817, 0.60038817, 0.60038817, 1)
@@ -43,7 +43,7 @@ bg_color = Color(0.48677072, 0.5847179, 0.7373294, 0.15)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_feubi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_odxms"]
-bg_color = Color(0.48677072, 0.5847179, 0.7373294, 0.3)
+bg_color = Color(0.48677072, 0.5847179, 0.7373294, 0.05)
 corner_radius_bottom_right = 30
 corner_radius_bottom_left = 12
 
@@ -51,14 +51,12 @@ corner_radius_bottom_left = 12
 corner_radius_bottom_right = 30
 corner_radius_bottom_left = 12
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n4iv4"]
-draw_center = false
-border_width_left = 4
-border_width_top = 4
-border_width_bottom = 4
-border_color = Color(0.3764706, 0.49019608, 0.6392157, 0)
-corner_radius_top_left = 2
-corner_radius_bottom_left = 2
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2xnho"]
+shader = ExtResource("3_qiw8s")
+shader_parameter/blur_lod = 2.000000095
+shader_parameter/bluish = 0.9
+shader_parameter/greenish = 0.6
+shader_parameter/reddish = 0.4
 
 [node name="battle HUD" type="Control" unique_id=1356573050]
 layout_mode = 3
@@ -139,7 +137,7 @@ anchors_preset = 0
 offset_right = 400.0
 offset_bottom = 180.0
 script = ExtResource("2_aln3r")
-offset = Vector2(150, -75)
+offset = Vector2(150, -50)
 skill_box = NodePath("../PanelContainer2")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelsContainer/PanelContainer" unique_id=1697860383]
@@ -151,7 +149,8 @@ theme_override_constants/separation = 0
 [node name="attacks" type="Button" parent="PanelsContainer/PanelContainer/VBoxContainer" unique_id=626330300]
 layout_mode = 2
 focus_mode = 0
-theme_override_colors/font_color = Color(0.28866997, 0.38849068, 0.5202431, 1)
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
@@ -159,7 +158,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_tomu7")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
-text = "  Attack"
+text = "   Attack"
 alignment = 0
 clip_text = true
 
@@ -175,7 +174,8 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_qbgpg")
 [node name="spells" type="Button" parent="PanelsContainer/PanelContainer/VBoxContainer" unique_id=1165403758]
 layout_mode = 2
 focus_mode = 0
-theme_override_colors/font_color = Color(0.28866997, 0.38849068, 0.5202431, 1)
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
@@ -183,7 +183,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
-text = "  Spell"
+text = "   Spell"
 alignment = 0
 clip_text = true
 
@@ -199,7 +199,8 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_mx1kb")
 [node name="Defend" type="Button" parent="PanelsContainer/PanelContainer/VBoxContainer" unique_id=675127005]
 layout_mode = 2
 focus_mode = 0
-theme_override_colors/font_color = Color(0.28866997, 0.38849068, 0.5202431, 1)
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
@@ -207,7 +208,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
-text = "  Defend"
+text = "   Defend"
 alignment = 0
 clip_text = true
 
@@ -223,7 +224,8 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_2xnho")
 [node name="Item" type="Button" parent="PanelsContainer/PanelContainer/VBoxContainer" unique_id=68666862]
 layout_mode = 2
 focus_mode = 0
-theme_override_colors/font_color = Color(0.28866997, 0.38849068, 0.5202431, 1)
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
@@ -231,7 +233,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
-text = "  Item"
+text = "   Item"
 alignment = 0
 clip_text = true
 
@@ -247,7 +249,8 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_4e0sn")
 [node name="Spare" type="Button" parent="PanelsContainer/PanelContainer/VBoxContainer" unique_id=498009233]
 layout_mode = 2
 focus_mode = 0
-theme_override_colors/font_color = Color(0.28866997, 0.38849068, 0.5202431, 1)
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
@@ -255,7 +258,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
-text = "  Spare"
+text = "   Spare"
 alignment = 0
 clip_text = true
 
@@ -271,7 +274,8 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_feubi")
 [node name="Run" type="Button" parent="PanelsContainer/PanelContainer/VBoxContainer" unique_id=1077111563]
 layout_mode = 2
 focus_mode = 0
-theme_override_colors/font_color = Color(0.28866997, 0.38849068, 0.5202431, 1)
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
@@ -279,7 +283,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_odxms")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
-text = "  Run"
+text = "   Run"
 alignment = 0
 clip_text = true
 
@@ -292,164 +296,242 @@ offset_bottom = 30.0
 mouse_filter = 1
 theme_override_styles/panel = SubResource("StyleBoxFlat_8xi6g")
 
-[node name="PanelContainer2" type="PanelContainer" parent="PanelsContainer" unique_id=1762642648 node_paths=PackedStringArray("back_button", "action_box")]
+[node name="PanelContainer2" type="Control" parent="PanelsContainer" unique_id=1995829223 node_paths=PackedStringArray("back_button", "action_box")]
 visible = false
-modulate = Color(1, 1, 1, 0)
-layout_mode = 1
-anchors_preset = -1
-offset_left = 225.0
-offset_top = 18.0
-offset_right = 237.0
-offset_bottom = 193.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_n4iv4")
+clip_contents = true
+anchors_preset = 0
+offset_left = 147.0
+offset_top = 17.0
+offset_right = 547.0
+offset_bottom = 197.0
 script = ExtResource("3_jmvs4")
 back_button = NodePath("../Button")
 action_box = NodePath("../PanelContainer")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelsContainer/PanelContainer2" unique_id=582641110]
-layout_mode = 2
-theme_override_constants/separation = 1
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelsContainer/PanelContainer2" unique_id=2065171375]
+layout_mode = 0
+offset_right = 396.0
+offset_bottom = 180.0
+theme_override_constants/separation = 0
 
-[node name="Attack" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=1510661653]
-custom_minimum_size = Vector2(0, 27)
+[node name="attacks" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=862819969]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tomu7")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
+text = "
+"
 alignment = 0
 clip_text = true
 
-[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Attack" unique_id=1270318814]
+[node name="Panel" type="Panel" parent="PanelsContainer/PanelContainer2/VBoxContainer/attacks" unique_id=976240443]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2xnho")
 layout_mode = 0
-offset_left = 240.0
-offset_top = 0.5
-offset_right = 375.0
-offset_bottom = 26.5
-theme_override_font_sizes/font_size = 18
-horizontal_alignment = 2
+offset_right = 400.0
+offset_bottom = 30.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_qbgpg")
 
-[node name="Spell" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=1867047808]
-custom_minimum_size = Vector2(0, 27)
+[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/attacks" unique_id=1058424175]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 2.0
+offset_right = 328.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="spells" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=1454398926]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
+theme_override_colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
+text = "
+"
 alignment = 0
 clip_text = true
 
-[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Spell" unique_id=1825576970]
+[node name="Panel" type="Panel" parent="PanelsContainer/PanelContainer2/VBoxContainer/spells" unique_id=709424885]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2xnho")
 layout_mode = 0
-offset_left = 240.0
-offset_top = 0.5
-offset_right = 375.0
-offset_bottom = 26.5
-theme_override_font_sizes/font_size = 18
-horizontal_alignment = 2
+offset_right = 400.0
+offset_bottom = 30.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_mx1kb")
 
-[node name="Defend" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=919502945]
-custom_minimum_size = Vector2(0, 27)
+[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/spells" unique_id=616318769]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 2.0
+offset_right = 328.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="Defend" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=1034692500]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
+text = "
+"
 alignment = 0
 clip_text = true
 
-[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Defend" unique_id=841816856]
+[node name="Panel" type="Panel" parent="PanelsContainer/PanelContainer2/VBoxContainer/Defend" unique_id=980972473]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2xnho")
 layout_mode = 0
-offset_left = 240.0
-offset_top = 0.5
-offset_right = 375.0
-offset_bottom = 26.5
-theme_override_font_sizes/font_size = 18
-horizontal_alignment = 2
+offset_right = 400.0
+offset_bottom = 30.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_2xnho")
 
-[node name="Item" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=2051637277]
-custom_minimum_size = Vector2(0, 27)
+[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Defend" unique_id=260643095]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 2.0
+offset_right = 328.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="Item" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=656912584]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
+text = "
+"
 alignment = 0
 clip_text = true
 
-[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Item" unique_id=1312167072]
+[node name="Panel" type="Panel" parent="PanelsContainer/PanelContainer2/VBoxContainer/Item" unique_id=1455137686]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2xnho")
 layout_mode = 0
-offset_left = 240.0
-offset_top = 0.5
-offset_right = 375.0
-offset_bottom = 26.5
-theme_override_font_sizes/font_size = 18
-horizontal_alignment = 2
+offset_right = 400.0
+offset_bottom = 30.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_4e0sn")
 
-[node name="Spare" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=352876057]
-custom_minimum_size = Vector2(0, 27)
+[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Item" unique_id=2099487308]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 2.0
+offset_right = 328.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="Spare" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=1843205063]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qiw8s")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
+text = "
+"
 alignment = 0
 clip_text = true
 
-[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Spare" unique_id=515839102]
+[node name="Panel" type="Panel" parent="PanelsContainer/PanelContainer2/VBoxContainer/Spare" unique_id=272001443]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2xnho")
 layout_mode = 0
-offset_left = 240.0
-offset_top = 0.5
-offset_right = 375.0
-offset_bottom = 26.5
-theme_override_font_sizes/font_size = 18
-horizontal_alignment = 2
+offset_right = 400.0
+offset_bottom = 30.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_feubi")
 
-[node name="Run" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=23582426]
-custom_minimum_size = Vector2(0, 27)
+[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Spare" unique_id=1956485563]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 2.0
+offset_right = 328.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="Run" type="Button" parent="PanelsContainer/PanelContainer2/VBoxContainer" unique_id=518694619]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
+theme_override_colors/font_hover_color = Color(0.12478068, 0.28511488, 0.40568098, 1)
 theme_override_font_sizes/font_size = 18
 theme_override_styles/normal = SubResource("StyleBoxFlat_r3b37")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_r3b37")
+theme_override_styles/hover = SubResource("StyleBoxFlat_odxms")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_r3b37")
 shortcut_feedback = false
 shortcut_in_tooltip = false
+text = "
+"
 alignment = 0
 clip_text = true
 
-[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Run" unique_id=169666925]
+[node name="Panel" type="Panel" parent="PanelsContainer/PanelContainer2/VBoxContainer/Run" unique_id=1433769131]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2xnho")
 layout_mode = 0
-offset_left = 240.0
-offset_top = 0.5
-offset_right = 375.0
-offset_bottom = 26.5
+offset_right = 400.0
+offset_bottom = 30.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_8xi6g")
+
+[node name="Label" type="Label" parent="PanelsContainer/PanelContainer2/VBoxContainer/Run" unique_id=315677059]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 2.0
+offset_right = 328.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.88235295, 0.90588236, 0.9529412, 1)
 theme_override_font_sizes/font_size = 18
-horizontal_alignment = 2
 
 [node name="Button" type="Button" parent="PanelsContainer" unique_id=2056322986]
 visible = false
-modulate = Color(1, 1, 1, 0)
 clip_contents = true
 layout_mode = 0
-offset_left = 194.0
+offset_left = 125.0
 offset_top = -22.0
-offset_right = 202.0
+offset_right = 188.44
 offset_bottom = 31.0
 theme_override_font_sizes/font_size = 32
 text = "←"
@@ -463,8 +545,8 @@ clip_text = true
 [connection signal="button_up" from="PanelsContainer/PanelContainer/VBoxContainer/Item" to="PanelsContainer/PanelContainer" method="_on_item_button_up"]
 [connection signal="button_up" from="PanelsContainer/PanelContainer/VBoxContainer/Spare" to="PanelsContainer/PanelContainer" method="_on_spare_button_up"]
 [connection signal="button_up" from="PanelsContainer/PanelContainer/VBoxContainer/Run" to="PanelsContainer/PanelContainer" method="_on_run_button_up"]
-[connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/Attack" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]
-[connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/Spell" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]
+[connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/attacks" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]
+[connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/spells" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]
 [connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/Defend" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]
 [connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/Item" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]
 [connection signal="button_up" from="PanelsContainer/PanelContainer2/VBoxContainer/Spare" to="PanelsContainer/PanelContainer2" method="_on_attack_or_spell_chosen" flags=18]

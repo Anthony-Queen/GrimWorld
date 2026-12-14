@@ -115,7 +115,7 @@ far = 30.0
 battle = NodePath("../../..")
 camera_3d = NodePath("../../../Camera3D")
 
-[node name="PanelContainer2" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="1" unique_id=1762642648 node_paths=PackedStringArray("battle")]
+[node name="PanelContainer2" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="1" unique_id=1995829223 node_paths=PackedStringArray("battle")]
 battle = NodePath("../../..")
 
 [node name="Button" parent="battle HUD/PanelsContainer" parent_id_path=PackedInt32Array(1109364801, 1649473603) index="2" unique_id=2056322986]

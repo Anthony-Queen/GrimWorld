@@ -1,4 +1,4 @@
-extends PanelContainer
+extends Control
 
 @export var battle: Node3D
 
@@ -23,12 +23,14 @@ func set_texts(node_name : String) -> void :
 			
 			i.disabled = false
 			i.flat = false
-			i.text = attacks_spells[n]
-			i.get_child(0).text = "(" + str(attack_spell_resource.type) + ")"
+			i.text = "   " + attacks_spells[n]
+			i.get_child(1).text = "(" + str(attack_spell_resource.type) + ")"
+			i.get_child(1).add_theme_color_override("font_color", back_button.get_theme_color("font_color"))
 		
 		else :
 			
-			i.queue_free()
+			i.disabled = true
+			i.flat = true
 		
 		n += 1
 
@@ -43,13 +45,13 @@ func fade_in_left_right() :
 	var t1 = get_tree().create_tween()
 	var t2 = get_tree().create_tween()
 	
-	t1.tween_property(self, "size", Vector2(390, 0), 0.25)
+	t1.tween_property(self, "size", Vector2(400, 180), 0.25)
 	t1.set_parallel()
 	t1.tween_property(back_button, "size", Vector2(96, 53), 0.25)
 	
-	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0), 0.25)
+	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.25)
 	t2.set_parallel()
-	t2.tween_property(back_button, "modulate", Color(1.0, 1.0, 1.0), 0.25)
+	t2.tween_property(back_button, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.25)
 	
 	await t2.finished
 
@@ -64,7 +66,7 @@ func fade_out_right_left() :
 	
 	t1.tween_property(self, "size", Vector2(0, 0), 0.25)
 	t1.set_parallel()
-	t1.tween_property(back_button, "size", Vector2(0, 53), 0.25)
+	t1.tween_property(back_button, "size", Vector2(0, 0), 0.25)
 	
 	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0, 0.0), 0.30)
 	t2.set_parallel()
@@ -75,8 +77,16 @@ func fade_out_right_left() :
 	back_button.visible = false
 
 
-
-func _on_attack_or_spell_chosen(source: BaseButton) -> void:
+func _on_attack_or_spell_chosen(source: BaseButton) -> void :
 	
-	battle.char_attacking.choose_enemy(attack_or_spell, source.text)
+	var attack_res : String = source.text.erase(0,3)
+	
+	battle.char_attacking.choose_enemy(attack_or_spell, attack_res)
+	
+	for i in self.get_child(0).get_children() :
+		
+		i.disabled = true
+		
+		i.get_child(1).add_theme_color_override("font_color", back_button.get_theme_color("font_disabled_color"))
+	
 	back_button.disabled = true

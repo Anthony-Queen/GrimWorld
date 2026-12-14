@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://dn7w2qlm35ode"]
+
+[ext_resource type="Script" uid="uid://dbvttd6wafjsm" path="res://Scripts/Data/attack_and_spells_attributes.gd" id="1_4mvcn"]
+
+[resource]
+script = ExtResource("1_4mvcn")
+damage = 50
+type = "Physical"

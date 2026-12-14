@@ -1,11 +1,11 @@
+Label
+Control
 SubViewportContainer
 SubViewport
 CanvasLayer
 Camera3D
-Control
 Container
 Panel
-Label
 Sprite2D
 WorldEnvironment
 MeshInstance3D

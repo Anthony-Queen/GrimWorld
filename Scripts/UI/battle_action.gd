@@ -6,7 +6,7 @@ extends Control
 
 @export var offset : Vector2
 @export var camera_3d : Camera3D
-@export var skill_box: PanelContainer
+@export var skill_box : Control
 
 
 # Change position to current turn's character
@@ -71,7 +71,7 @@ func fade_in_left_right() :
 	var t2 = get_tree().create_tween()
 	
 	t1.tween_property(self, "size", Vector2(400, 180), 0.3)
-	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0), 0.3)
+	t2.tween_property(self, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
 	
 	await t2.finished
 
